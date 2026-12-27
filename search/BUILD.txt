@@ -1,0 +1,3 @@
+Build: g++ -O3 -march=native -fopenmp -o prod2 prod2.cpp   (needs AVX-512, about 13 GB of memory)
+Run:   ./prod2 cert.txt 100000 4 1000000 0 1024 2.5e9 300 180 0.14 1.03
+It appends to cert.txt and can be restarted. An orphan, if met, would be written to ORPHAN.txt.
